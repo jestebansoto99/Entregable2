@@ -1,0 +1,161 @@
+
+   
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body{
+    background: #f4f9f4;
+    color: #2f3e2f;
+}
+
+
+header{
+    background: linear-gradient(135deg,#2e7d32,#66bb6a);
+    color: white;
+    text-align: center;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+
+nav{
+    background: #1b5e20;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    background: #66bb6a;
+}
+
+
+.hero{
+    text-align: center;
+    padding: 50px 20px;
+    background: #e8f5e9;
+}
+
+.hero h2{
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.hero p{
+    margin-bottom: 20px;
+}
+
+.hero button{
+    background: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.hero button:hover{
+    background: #66bb6a;
+}
+
+
+.card{
+    background: white;
+    width: 80%;
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+.card h2{
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.card p{
+    line-height: 1.6;
+}
+
+.card img{
+    width: 30%;
+    border-radius: 12px;
+    margin-top: 15px;
+}
+
+.seccion{
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.seccion h2{
+    color: #2e7d32;
+    margin-bottom: 10px;
+}
+
+.seccion ul{
+    padding-left: 20px;
+}
+
+.seccion li{
+    margin: 8px 0;
+}
+
+
+.galeria{
+    width: 80%;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.galeria h2{
+    color: #2e7d32;
+    margin-bottom: 15px;
+}
+
+.galeria img{
+    width: 20%;
+    margin: 10px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+/* FOOTER */
+footer{
+    background: #1b5e20;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+    .card,
+    .seccion,
+    .galeria{
+        width: 90%;
+    }
+
+    .galeria img{
+        width: 80%;
+    }
+}
